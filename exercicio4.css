@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+}
+.menu {
+    background-color: #6dc482;
+}
+.menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.menu ul li a {
+    display: flex;
+    padding: 15px;
+    color: #000000;
+}
+
+.menu ul li a:hover {
+    background-color: #68af80;
+}
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .menu ul li {
+        margin: 5px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu ul li a {
+        width: 100%;
+    }
+}

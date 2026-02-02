@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+.divresponsiva {
+    width: 50%;
+    background-color: #e7f7e8;
+    padding: 20px;
+}
+.divizinha{
+    color:black
+}
+@media (max-width: 600px) {
+    .divresponsiva {
+        width: 100%;
+    }
+}

@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+.btn {
+    padding: 20px 40px; 
+    font-size: 18px;
+    background-color: #b8f0bb;
+    color: #110000;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color:  #b8f0bb;
+}
+@media (max-width: 600px) {
+    .btn {
+        padding: 10px 20px; 
+        font-size: 16px;
+    }
+}
